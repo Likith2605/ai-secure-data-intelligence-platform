@@ -2,7 +2,7 @@
 
 A full-stack, AI-powered security platform designed for hackathons. This platform provides real-time data scanning, log analysis, and risk assessment using a multi-layered intelligence engine.
 
-## 🚀 Key Features
+##  Key Features
 
 - **Multi-Format Data Ingestion**: Supports `.txt`, `.log`, `.csv`, `.pdf`, and `.docx` file uploads.
 - **Real-Time Intelligence Scanner**: High-speed regex-based scanning for PII (emails, phone numbers), API keys, passwords, AWS credentials, and more.
@@ -14,15 +14,15 @@ A full-stack, AI-powered security platform designed for hackathons. This platfor
   - **Live Buffer Stream**: Inspect processed content with real-time highlighting of risky segments.
 - **Security Hardened**: Features Glassmorphism UI, rate limiting, and robust error guards to prevent crashes during large file processing.
 
-## 🛠️ Tech Stack
+# Tech Stack
 
 - **Frontend**: React 19, Vite, Tailwind CSS 4, Lucide React, Axios.
 - **Backend**: Node.js, Express, Multer, PDF-Parse, Mammoth, OpenAI SDK.
 - **Aesthetics**: Glassmorphism, Dynamic Cyber Backgrounds, Framer Motion (conceptually integrated through animations).
 
-## 📦 Installation & Setup
+#  Installation & Setup
 
-### 1. Clone the repository
+# 1. Clone the repository
 ```bash
 git clone <repository-url>
 cd ai-secure-data-intelligence-platform
@@ -45,7 +45,7 @@ cd ../frontend
 npm install
 ```
 
-## 🚦 Execution
+## Execution
 
 ### Start the Backend
 ```bash
@@ -60,8 +60,8 @@ npm run dev
 ```
 Navigate to `http://localhost:5173/` to access the platform.
 
-## 🛡️ Security Policy
+##  Security Policy
 This platform is intended for development and security research purposes. Always ensure you have permission before scanning sensitive data.
 
-## 📄 License
+##  License
 ISC License
