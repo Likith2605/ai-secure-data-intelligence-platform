@@ -1,3 +1,4 @@
+require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
 const multer = require('multer');
@@ -22,10 +23,6 @@ process.on('unhandledRejection', (reason, p) => {
     console.error('CRITICAL: Unhandled Rejection at:', p, 'reason:', reason);
 });
 
-// 1. Backend Status Check Route
-app.get('/', (req, res) => {
-    res.json({ message: "AI Secure Data Intelligence Platform API" });
-});
 
 // Configure Rate Limiting in memory (or disk if large)
 const upload = multer({ 
